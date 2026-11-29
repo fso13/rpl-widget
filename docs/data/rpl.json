@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-11-28T21:39:04+03:00",
+  "updatedAt": "2026-11-29T03:01:19+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -10125,8 +10125,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665057-rubin-akron-28-11-2026",
-      "stadium": "Ак Барс Арена",
-      "referee": "Иванов",
       "events": [
         {
           "type": "goal",
@@ -10177,6 +10175,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Ак Барс Арена",
+      "referee": "Иванов",
       "detailsVersion": 3
     },
     {
@@ -10193,8 +10193,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665060-tsska-zenit-28-11-2026",
-      "stadium": "ВЭБ Арена",
-      "referee": "Танашев",
       "events": [
         {
           "type": "own_goal",
@@ -10252,6 +10250,8 @@
           "away": "0"
         }
       ],
+      "stadium": "ВЭБ Арена",
+      "referee": "Танашев",
       "detailsVersion": 3
     },
     {
@@ -10268,8 +10268,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665062-baltika-akhmat-28-11-2026",
-      "stadium": "Ростех Арена (Калининград)",
-      "referee": "Казарцев",
       "events": [
         {
           "type": "yellow",
@@ -10324,6 +10322,8 @@
           "away": "1"
         }
       ],
+      "stadium": "Ростех Арена (Калининград)",
+      "referee": "Казарцев",
       "detailsVersion": 3
     },
     {
