@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-11-29T20:26:08+03:00",
+  "updatedAt": "2026-11-29T21:58:47+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -205,6 +205,26 @@
     },
     {
       "rank": 11,
+      "team": "Локомотив",
+      "slug": "lokomotiv",
+      "played": 16,
+      "won": 4,
+      "drawn": 5,
+      "lost": 7,
+      "goalsFor": 19,
+      "goalsAgainst": 22,
+      "goalDiff": -3,
+      "points": 17,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "rank": 12,
       "team": "Ахмат",
       "slug": "akhmat",
       "played": 16,
@@ -224,27 +244,27 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 13,
       "team": "Динамо Мх",
       "slug": "dinamo-mh",
-      "played": 15,
+      "played": 16,
       "won": 5,
       "drawn": 2,
-      "lost": 8,
-      "goalsFor": 18,
-      "goalsAgainst": 27,
-      "goalDiff": -9,
+      "lost": 9,
+      "goalsFor": 19,
+      "goalsAgainst": 29,
+      "goalDiff": -10,
       "points": 17,
       "form": [
-        "D",
         "L",
         "L",
         "W",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "Родина",
       "slug": "rodina",
       "played": 16,
@@ -258,26 +278,6 @@
       "form": [
         "W",
         "W",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "rank": 14,
-      "team": "Локомотив",
-      "slug": "lokomotiv",
-      "played": 15,
-      "won": 3,
-      "drawn": 5,
-      "lost": 7,
-      "goalsFor": 17,
-      "goalsAgainst": 21,
-      "goalDiff": -4,
-      "points": 14,
-      "form": [
-        "D",
-        "L",
         "L",
         "L",
         "W"
@@ -10340,8 +10340,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665061-orenburg-rodina-28-11-2026",
-      "stadium": "Газовик",
-      "referee": "Заика",
       "events": [
         {
           "type": "yellow",
@@ -10416,6 +10414,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Газовик",
+      "referee": "Заика",
       "detailsVersion": 3
     },
     {
@@ -10432,8 +10432,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665059-rostov-krasnodar-28-11-2026",
-      "stadium": "Ростов Арена",
-      "referee": "Прокопов",
       "events": [
         {
           "type": "yellow",
@@ -10516,6 +10514,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Ростов Арена",
+      "referee": "Прокопов",
       "detailsVersion": 3
     },
     {
@@ -10532,8 +10532,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665058-kryliasovetov-dinamo-28-11-2026",
-      "stadium": "Солидарность Арена (Самара-Арена)",
-      "referee": "Буланов",
       "events": [
         {
           "type": "yellow",
@@ -10606,6 +10604,8 @@
           "away": "2"
         }
       ],
+      "stadium": "Солидарность Арена (Самара-Арена)",
+      "referee": "Буланов",
       "detailsVersion": 3
     },
     {
@@ -10617,13 +10617,11 @@
       "away": "Динамо Мх",
       "homeSlug": "lokomotiv",
       "awaySlug": "dinamo-mh",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 1,
-      "live": "36'",
-      "status": "live",
+      "live": null,
+      "status": "finished",
       "url": "/football/rpl/552665055-lokomotiv-dinamo-28-11-2026",
-      "stadium": "РЖД Арена (Локомотив)",
-      "referee": "Шафеев",
       "events": [
         {
           "type": "goal",
@@ -10657,6 +10655,8 @@
           "away": "0"
         }
       ],
+      "stadium": "РЖД Арена (Локомотив)",
+      "referee": "Шафеев",
       "detailsVersion": 3
     },
     {
