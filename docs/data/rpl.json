@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-11-29T11:50:33+03:00",
+  "updatedAt": "2026-11-29T20:26:08+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -27,19 +27,19 @@
       "rank": 2,
       "team": "Динамо М",
       "slug": "dinamo-m",
-      "played": 15,
+      "played": 16,
       "won": 10,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 3,
       "goalsFor": 24,
       "goalsAgainst": 14,
       "goalDiff": 10,
-      "points": 32,
+      "points": 33,
       "form": [
-        "W",
         "L",
         "W",
         "W",
+        "D",
         "D"
       ]
     },
@@ -67,19 +67,19 @@
       "rank": 4,
       "team": "Краснодар",
       "slug": "krasnodar",
-      "played": 15,
+      "played": 16,
       "won": 7,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 2,
-      "goalsFor": 26,
-      "goalsAgainst": 19,
+      "goalsFor": 27,
+      "goalsAgainst": 20,
       "goalDiff": 7,
-      "points": 27,
+      "points": 28,
       "form": [
-        "D",
         "D",
         "L",
         "W",
+        "D",
         "D"
       ]
     },
@@ -147,58 +147,58 @@
       "rank": 8,
       "team": "Ростов",
       "slug": "rostov",
-      "played": 15,
+      "played": 16,
       "won": 6,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 19,
+      "goalsFor": 22,
+      "goalsAgainst": 20,
       "goalDiff": 2,
-      "points": 22,
+      "points": 23,
       "form": [
-        "D",
         "W",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
       "rank": 9,
       "team": "Крылья Советов",
       "slug": "krylia",
-      "played": 15,
+      "played": 16,
       "won": 4,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 5,
       "goalsFor": 19,
       "goalsAgainst": 23,
       "goalDiff": -4,
-      "points": 18,
+      "points": 19,
       "form": [
-        "L",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
       "rank": 10,
       "team": "Оренбург",
       "slug": "orenburg",
-      "played": 15,
+      "played": 16,
       "won": 3,
       "drawn": 8,
-      "lost": 4,
-      "goalsFor": 14,
-      "goalsAgainst": 16,
-      "goalDiff": -2,
+      "lost": 5,
+      "goalsFor": 15,
+      "goalsAgainst": 18,
+      "goalDiff": -3,
       "points": 17,
       "form": [
-        "D",
         "W",
         "D",
+        "L",
         "L",
         "L"
       ]
@@ -245,6 +245,26 @@
     },
     {
       "rank": 13,
+      "team": "Родина",
+      "slug": "rodina",
+      "played": 16,
+      "won": 4,
+      "drawn": 3,
+      "lost": 9,
+      "goalsFor": 17,
+      "goalsAgainst": 31,
+      "goalDiff": -14,
+      "points": 15,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "rank": 14,
       "team": "Локомотив",
       "slug": "lokomotiv",
       "played": 15,
@@ -261,26 +281,6 @@
         "L",
         "L",
         "W"
-      ]
-    },
-    {
-      "rank": 14,
-      "team": "Родина",
-      "slug": "rodina",
-      "played": 15,
-      "won": 3,
-      "drawn": 3,
-      "lost": 9,
-      "goalsFor": 15,
-      "goalsAgainst": 30,
-      "goalDiff": -15,
-      "points": 12,
-      "form": [
-        "D",
-        "W",
-        "W",
-        "L",
-        "L"
       ]
     },
     {
@@ -10335,11 +10335,88 @@
       "away": "Родина",
       "homeSlug": "orenburg",
       "awaySlug": "rodina",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665061-orenburg-rodina-28-11-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665061-orenburg-rodina-28-11-2026",
+      "stadium": "Газовик",
+      "referee": "Заика",
+      "events": [
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "40'",
+          "player": "Егорычев"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "41'",
+          "player": "Томпсон",
+          "assist": null
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "45'",
+          "player": "Пуэбла"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "51'",
+          "player": "Посо"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "57'",
+          "playerIn": "Тимошенко",
+          "playerOut": "Егорычев"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "69'",
+          "playerIn": "Надэ",
+          "playerOut": "Мещанинов"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "69'",
+          "playerIn": "Рейна",
+          "playerOut": "Максименко"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "80'",
+          "player": "Надэ",
+          "assist": "Онугха"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "85'",
+          "player": "Онугха",
+          "assist": "Силва"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Офсайды",
+          "home": "2",
+          "away": "2"
+        },
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-11-29-Ростов-Краснодар",
@@ -10350,11 +10427,96 @@
       "away": "Краснодар",
       "homeSlug": "rostov",
       "awaySlug": "krasnodar",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665059-rostov-krasnodar-28-11-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665059-rostov-krasnodar-28-11-2026",
+      "stadium": "Ростов Арена",
+      "referee": "Прокопов",
+      "events": [
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "8'",
+          "player": "Сако"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "37'",
+          "player": "Воробьёв"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "39'",
+          "player": "Чистяков"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "45'",
+          "player": "Сулейманов"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "45'",
+          "player": "Кристиан"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "55'",
+          "playerIn": "Черников",
+          "playerOut": "Воробьёв"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "55'",
+          "playerIn": "Пальцев",
+          "playerOut": "Вахания"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "62'",
+          "player": "Олусегун",
+          "assist": "Лангович"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "71'",
+          "player": "Оласа",
+          "assist": null
+        }
+      ],
+      "stats": [
+        {
+          "name": "Голы",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Офсайды",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Нарушения",
+          "home": "19",
+          "away": "19"
+        },
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-11-29-Крылья Советов-Динамо М",
@@ -10365,11 +10527,86 @@
       "away": "Динамо М",
       "homeSlug": "krylia",
       "awaySlug": "dinamo-m",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665058-kryliasovetov-dinamo-28-11-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665058-kryliasovetov-dinamo-28-11-2026",
+      "stadium": "Солидарность Арена (Самара-Арена)",
+      "referee": "Буланов",
+      "events": [
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "50'",
+          "player": "Касерес"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "62'",
+          "playerIn": "Баньяц",
+          "playerOut": "Столбов"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "62'",
+          "playerIn": "Чесноков",
+          "playerOut": "Макаров"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "63'",
+          "player": "Чесноков"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "64'",
+          "playerIn": "Гладышев",
+          "playerOut": "Гомес"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "64'",
+          "playerIn": "Зайдензаль",
+          "playerOut": "Гутьеррес"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "84'",
+          "playerIn": "Фернандес",
+          "playerOut": "Салтыков"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "84'",
+          "player": "Витюгов"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Голы",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Офсайды",
+          "home": "2",
+          "away": "2"
+        },
+        {
+          "name": "Желтые карточки",
+          "home": "2",
+          "away": "2"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-11-29-Локомотив-Динамо Мх",
@@ -10380,11 +10617,47 @@
       "away": "Динамо Мх",
       "homeSlug": "lokomotiv",
       "awaySlug": "dinamo-mh",
-      "homeScore": null,
-      "awayScore": null,
-      "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665055-lokomotiv-dinamo-28-11-2026"
+      "homeScore": 1,
+      "awayScore": 1,
+      "live": "36'",
+      "status": "live",
+      "url": "/football/rpl/552665055-lokomotiv-dinamo-28-11-2026",
+      "stadium": "РЖД Арена (Локомотив)",
+      "referee": "Шафеев",
+      "events": [
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "7'",
+          "player": "Кузяев",
+          "assist": null
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "31'",
+          "player": "Комличенко",
+          "assist": "Морозов"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Голы",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Желтые карточки",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-11-30-Факел-Спартак",
