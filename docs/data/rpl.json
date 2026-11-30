@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-11-30T04:12:24+03:00",
+  "updatedAt": "2026-11-30T04:47:00+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -10622,8 +10622,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665055-lokomotiv-dinamo-28-11-2026",
-      "stadium": "РЖД Арена (Локомотив)",
-      "referee": "Шафеев",
       "events": [
         {
           "type": "goal",
@@ -10674,6 +10672,8 @@
           "away": "0"
         }
       ],
+      "stadium": "РЖД Арена (Локомотив)",
+      "referee": "Шафеев",
       "detailsVersion": 3
     },
     {
