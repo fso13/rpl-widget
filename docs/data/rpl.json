@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-11-30T14:03:27+03:00",
+  "updatedAt": "2026-12-01T02:54:14+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -47,19 +47,19 @@
       "rank": 3,
       "team": "Спартак",
       "slug": "spartak",
-      "played": 15,
+      "played": 16,
       "won": 9,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 3,
       "goalsFor": 28,
       "goalsAgainst": 12,
       "goalDiff": 16,
-      "points": 30,
+      "points": 31,
       "form": [
-        "W",
         "L",
         "W",
         "W",
+        "D",
         "D"
       ]
     },
@@ -307,20 +307,20 @@
       "rank": 16,
       "team": "Факел",
       "slug": "fakel",
-      "played": 15,
+      "played": 16,
       "won": 2,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 10,
       "goalsFor": 11,
       "goalsAgainst": 23,
       "goalDiff": -12,
-      "points": 9,
+      "points": 10,
       "form": [
+        "L",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "L",
-        "W"
+        "D"
       ]
     }
   ],
@@ -10685,11 +10685,60 @@
       "away": "Спартак",
       "homeSlug": "fakel",
       "awaySlug": "spartak",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665056-fakel-spartak-28-11-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665056-fakel-spartak-28-11-2026",
+      "stadium": "Факел",
+      "referee": "Матвеев",
+      "events": [
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "36'",
+          "player": "Бабич"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "41'",
+          "playerIn": "Пруцев",
+          "playerOut": "Умяров"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "44'",
+          "player": "Жедсон"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "46'",
+          "playerIn": "Денисов",
+          "playerOut": "Бабич"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "57'",
+          "player": "Якимов"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Голы",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-04-Динамо Мх-Крылья Советов",
