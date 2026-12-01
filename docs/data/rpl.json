@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-01T02:54:14+03:00",
+  "updatedAt": "2026-12-01T12:15:12+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -10690,8 +10690,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665056-fakel-spartak-28-11-2026",
-      "stadium": "Факел",
-      "referee": "Матвеев",
       "events": [
         {
           "type": "yellow",
@@ -10738,6 +10736,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Факел",
+      "referee": "Матвеев",
       "detailsVersion": 3
     },
     {
