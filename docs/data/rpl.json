@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-04T18:47:04+03:00",
+  "updatedAt": "2026-12-04T22:34:23+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -167,20 +167,20 @@
       "rank": 9,
       "team": "Крылья Советов",
       "slug": "krylia",
-      "played": 16,
-      "won": 4,
+      "played": 17,
+      "won": 5,
       "drawn": 7,
       "lost": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 23,
-      "goalDiff": -4,
-      "points": 19,
+      "goalsFor": 21,
+      "goalsAgainst": 24,
+      "goalDiff": -3,
+      "points": 22,
       "form": [
-        "W",
         "L",
         "W",
         "L",
-        "D"
+        "D",
+        "W"
       ]
     },
     {
@@ -247,19 +247,19 @@
       "rank": 13,
       "team": "Динамо Мх",
       "slug": "dinamo-mh",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "drawn": 2,
-      "lost": 9,
-      "goalsFor": 19,
-      "goalsAgainst": 29,
-      "goalDiff": -10,
+      "lost": 10,
+      "goalsFor": 20,
+      "goalsAgainst": 31,
+      "goalDiff": -11,
       "points": 17,
       "form": [
         "L",
-        "L",
         "W",
         "D",
+        "L",
         "L"
       ]
     },
@@ -10749,11 +10749,64 @@
       "away": "Крылья Советов",
       "homeSlug": "dinamo-mh",
       "awaySlug": "krylia",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665064-dinamo-kryliasovetov-04-12-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665064-dinamo-kryliasovetov-04-12-2026",
+      "stadium": "Анжи-Арена",
+      "referee": "Сухой",
+      "events": [
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "6'",
+          "player": "Вальдемиро",
+          "assist": "Махамаджонов"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "24'",
+          "player": "Столбов",
+          "assist": null
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "37'",
+          "player": "Костанца"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "44'",
+          "playerIn": "Фернандес",
+          "playerOut": "Божин"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "46'",
+          "playerIn": "Мрезиг",
+          "playerOut": "Глушков"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "77'",
+          "player": "Баньяц",
+          "assist": null
+        }
+      ],
+      "stats": [
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-05-Акрон-Оренбург",
