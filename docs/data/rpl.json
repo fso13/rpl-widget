@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-05T05:14:40+03:00",
+  "updatedAt": "2026-12-05T13:52:08+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -10817,11 +10817,47 @@
       "away": "Оренбург",
       "homeSlug": "akron",
       "awaySlug": "orenburg",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 0,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665069-akron-orenburg-04-12-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665069-akron-orenburg-04-12-2026",
+      "stadium": "Солидарность Арена (Самара-Арена)",
+      "referee": "Чебан",
+      "events": [
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "11'",
+          "player": "Оганесян"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "17'",
+          "player": "Пестряков",
+          "assist": "Шуманский"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "25'",
+          "player": "Беншимол"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Угловые",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-05-Родина-ЦСКА",
