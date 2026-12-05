@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-04T22:34:23+03:00",
+  "updatedAt": "2026-12-05T05:03:03+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -10754,8 +10754,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665064-dinamo-kryliasovetov-04-12-2026",
-      "stadium": "Анжи-Арена",
-      "referee": "Сухой",
       "events": [
         {
           "type": "goal",
@@ -10806,6 +10804,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Анжи-Арена",
+      "referee": "Сухой",
       "detailsVersion": 3
     },
     {
