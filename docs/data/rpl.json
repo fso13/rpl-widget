@@ -1,26 +1,26 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-05T13:52:08+03:00",
+  "updatedAt": "2026-12-05T22:02:08+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
       "rank": 1,
       "team": "Зенит",
       "slug": "zenit",
-      "played": 16,
+      "played": 17,
       "won": 11,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 4,
-      "goalsFor": 37,
-      "goalsAgainst": 19,
+      "goalsFor": 38,
+      "goalsAgainst": 20,
       "goalDiff": 18,
-      "points": 34,
+      "points": 35,
       "form": [
-        "W",
         "W",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
@@ -87,17 +87,17 @@
       "rank": 5,
       "team": "ЦСКА",
       "slug": "cska",
-      "played": 16,
+      "played": 17,
       "won": 7,
       "drawn": 5,
-      "lost": 4,
-      "goalsFor": 25,
-      "goalsAgainst": 22,
-      "goalDiff": 3,
+      "lost": 5,
+      "goalsFor": 28,
+      "goalsAgainst": 29,
+      "goalDiff": -1,
       "points": 26,
       "form": [
-        "W",
         "D",
+        "L",
         "L",
         "L",
         "L"
@@ -105,6 +105,26 @@
     },
     {
       "rank": 6,
+      "team": "Балтика",
+      "slug": "baltika",
+      "played": 17,
+      "won": 6,
+      "drawn": 6,
+      "lost": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 16,
+      "goalDiff": 5,
+      "points": 24,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "rank": 7,
       "team": "Рубин",
       "slug": "rubin",
       "played": 16,
@@ -119,26 +139,6 @@
         "L",
         "W",
         "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "rank": 7,
-      "team": "Балтика",
-      "slug": "baltika",
-      "played": 16,
-      "won": 6,
-      "drawn": 5,
-      "lost": 5,
-      "goalsFor": 20,
-      "goalsAgainst": 15,
-      "goalDiff": 5,
-      "points": 23,
-      "form": [
-        "D",
-        "W",
-        "L",
         "W",
         "W"
       ]
@@ -185,38 +185,78 @@
     },
     {
       "rank": 10,
-      "team": "Оренбург",
-      "slug": "orenburg",
-      "played": 16,
-      "won": 3,
-      "drawn": 8,
-      "lost": 5,
-      "goalsFor": 15,
-      "goalsAgainst": 18,
+      "team": "Локомотив",
+      "slug": "lokomotiv",
+      "played": 17,
+      "won": 4,
+      "drawn": 6,
+      "lost": 7,
+      "goalsFor": 21,
+      "goalsAgainst": 24,
       "goalDiff": -3,
-      "points": 17,
+      "points": 18,
       "form": [
+        "L",
+        "L",
         "W",
-        "D",
-        "L",
-        "L",
-        "L"
+        "W",
+        "D"
       ]
     },
     {
       "rank": 11,
-      "team": "Локомотив",
-      "slug": "lokomotiv",
-      "played": 16,
-      "won": 4,
-      "drawn": 5,
-      "lost": 7,
-      "goalsFor": 19,
-      "goalsAgainst": 22,
+      "team": "Оренбург",
+      "slug": "orenburg",
+      "played": 17,
+      "won": 3,
+      "drawn": 9,
+      "lost": 5,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
       "goalDiff": -3,
-      "points": 17,
+      "points": 18,
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "rank": 12,
+      "team": "Ахмат",
+      "slug": "akhmat",
+      "played": 17,
+      "won": 4,
+      "drawn": 6,
+      "lost": 7,
+      "goalsFor": 20,
+      "goalsAgainst": 23,
+      "goalDiff": -3,
+      "points": 18,
       "form": [
         "L",
+        "W",
+        "W",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "rank": 13,
+      "team": "Родина",
+      "slug": "rodina",
+      "played": 17,
+      "won": 5,
+      "drawn": 3,
+      "lost": 9,
+      "goalsFor": 24,
+      "goalsAgainst": 34,
+      "goalDiff": -10,
+      "points": 18,
+      "form": [
+        "W",
         "L",
         "L",
         "W",
@@ -224,27 +264,7 @@
       ]
     },
     {
-      "rank": 12,
-      "team": "Ахмат",
-      "slug": "akhmat",
-      "played": 16,
-      "won": 4,
-      "drawn": 5,
-      "lost": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 21,
-      "goalDiff": -3,
-      "points": 17,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "rank": 13,
+      "rank": 14,
       "team": "Динамо Мх",
       "slug": "dinamo-mh",
       "played": 17,
@@ -264,43 +284,23 @@
       ]
     },
     {
-      "rank": 14,
-      "team": "Родина",
-      "slug": "rodina",
-      "played": 16,
-      "won": 4,
-      "drawn": 3,
-      "lost": 9,
-      "goalsFor": 17,
-      "goalsAgainst": 31,
-      "goalDiff": -14,
-      "points": 15,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
       "rank": 15,
       "team": "Акрон",
       "slug": "akron",
-      "played": 16,
+      "played": 17,
       "won": 2,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 8,
-      "goalsFor": 17,
-      "goalsAgainst": 30,
+      "goalsFor": 18,
+      "goalsAgainst": 31,
       "goalDiff": -13,
-      "points": 12,
+      "points": 13,
       "form": [
-        "W",
         "L",
         "L",
         "L",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
@@ -10818,12 +10818,10 @@
       "homeSlug": "akron",
       "awaySlug": "orenburg",
       "homeScore": 1,
-      "awayScore": 0,
+      "awayScore": 1,
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665069-akron-orenburg-04-12-2026",
-      "stadium": "Солидарность Арена (Самара-Арена)",
-      "referee": "Чебан",
       "events": [
         {
           "type": "yellow",
@@ -10857,6 +10855,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Солидарность Арена (Самара-Арена)",
+      "referee": "Чебан",
       "detailsVersion": 3
     },
     {
@@ -10868,11 +10868,110 @@
       "away": "ЦСКА",
       "homeSlug": "rodina",
       "awaySlug": "cska",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 7,
+      "awayScore": 3,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665070-rodina-tsska-04-12-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665070-rodina-tsska-04-12-2026",
+      "stadium": "Арена Химки",
+      "referee": "Новиков",
+      "events": [
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "12'",
+          "player": "Онугха",
+          "assist": "Мачадо"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "14'",
+          "player": "Глебов",
+          "assist": "Круговой"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "39'",
+          "playerIn": "Гогличидзе",
+          "playerOut": "Силва"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "40'",
+          "player": "Онугха",
+          "assist": "Максименко"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "45'",
+          "player": "Глебов",
+          "assist": "Аззи"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "52'",
+          "player": "Максименко",
+          "assist": "Гогличидзе"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "54'",
+          "player": "Посо",
+          "assist": null
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "58'",
+          "player": "Надэ",
+          "assist": null
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "66'",
+          "player": "Глебов",
+          "assist": "Обляков"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "72'",
+          "player": "Онугха",
+          "assist": null
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "81'",
+          "player": "Максименко",
+          "assist": "Абдусаламов"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Угловые",
+          "home": "4",
+          "away": "4"
+        },
+        {
+          "name": "Офсайды",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-05-Зенит-Балтика",
@@ -10883,11 +10982,81 @@
       "away": "Балтика",
       "homeSlug": "zenit",
       "awaySlug": "baltika",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665065-zenit-baltika-04-12-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665065-zenit-baltika-04-12-2026",
+      "stadium": "Газпром Арена",
+      "referee": "Прокопов",
+      "events": [
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "5'",
+          "player": "Соболев",
+          "assist": "Вега"
+        },
+        {
+          "type": "red",
+          "side": "home",
+          "minute": "25'",
+          "player": "Глушенков"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "25'",
+          "player": "Муфи"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "29'",
+          "player": "Шильцов"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "43'",
+          "playerIn": "Поспелов",
+          "playerOut": "Шильцов"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "43'",
+          "playerIn": "Хиль",
+          "playerOut": "Шнапцев"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "46'",
+          "playerIn": "Петров",
+          "playerOut": "Муфи"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "90'",
+          "player": "Поспелов",
+          "assist": "Чивич"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Голы",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Угловые",
+          "home": "4",
+          "away": "4"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-05-Ахмат-Локомотив",
@@ -10898,11 +11067,81 @@
       "away": "Локомотив",
       "homeSlug": "akhmat",
       "awaySlug": "lokomotiv",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665063-akhmat-lokomotiv-04-12-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665063-akhmat-lokomotiv-04-12-2026",
+      "stadium": "Ахмат-Арена",
+      "referee": "Левников",
+      "events": [
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "9'",
+          "player": "Фассон",
+          "assist": null
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "32'",
+          "player": "Мостовой"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "45'",
+          "player": "Самородов",
+          "assist": null
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "45'",
+          "player": "Келиано"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "53'",
+          "playerIn": "Ньямси",
+          "playerOut": "Чевардин"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "57'",
+          "player": "Годяев"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "58'",
+          "player": "Садулаев",
+          "assist": null
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "62'",
+          "player": "Бабкин",
+          "assist": null
+        }
+      ],
+      "stats": [
+        {
+          "name": "Голы",
+          "home": "2",
+          "away": "2"
+        },
+        {
+          "name": "Офсайды",
+          "home": "2",
+          "away": "2"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-06-Факел-Ростов",
