@@ -1,10 +1,30 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-06T12:26:56+03:00",
+  "updatedAt": "2026-12-06T21:12:54+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
       "rank": 1,
+      "team": "Динамо М",
+      "slug": "dinamo-m",
+      "played": 17,
+      "won": 11,
+      "drawn": 3,
+      "lost": 3,
+      "goalsFor": 27,
+      "goalsAgainst": 15,
+      "goalDiff": 12,
+      "points": 36,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "rank": 2,
       "team": "Зенит",
       "slug": "zenit",
       "played": 17,
@@ -24,43 +44,23 @@
       ]
     },
     {
-      "rank": 2,
-      "team": "Динамо М",
-      "slug": "dinamo-m",
-      "played": 16,
-      "won": 10,
-      "drawn": 3,
-      "lost": 3,
-      "goalsFor": 24,
-      "goalsAgainst": 14,
-      "goalDiff": 10,
-      "points": 33,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "D",
-        "D"
-      ]
-    },
-    {
       "rank": 3,
       "team": "Спартак",
       "slug": "spartak",
-      "played": 16,
+      "played": 17,
       "won": 9,
       "drawn": 4,
-      "lost": 3,
-      "goalsFor": 28,
-      "goalsAgainst": 12,
-      "goalDiff": 16,
+      "lost": 4,
+      "goalsFor": 29,
+      "goalsAgainst": 15,
+      "goalDiff": 14,
       "points": 31,
       "form": [
-        "L",
         "W",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -105,26 +105,6 @@
     },
     {
       "rank": 6,
-      "team": "Балтика",
-      "slug": "baltika",
-      "played": 17,
-      "won": 6,
-      "drawn": 6,
-      "lost": 5,
-      "goalsFor": 21,
-      "goalsAgainst": 16,
-      "goalDiff": 5,
-      "points": 24,
-      "form": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "rank": 7,
       "team": "Рубин",
       "slug": "rubin",
       "played": 16,
@@ -144,22 +124,42 @@
       ]
     },
     {
+      "rank": 7,
+      "team": "Балтика",
+      "slug": "baltika",
+      "played": 17,
+      "won": 6,
+      "drawn": 6,
+      "lost": 5,
+      "goalsFor": 21,
+      "goalsAgainst": 16,
+      "goalDiff": 5,
+      "points": 24,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
       "rank": 8,
       "team": "Ростов",
       "slug": "rostov",
-      "played": 16,
+      "played": 17,
       "won": 6,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 5,
-      "goalsFor": 22,
-      "goalsAgainst": 20,
+      "goalsFor": 24,
+      "goalsAgainst": 22,
       "goalDiff": 2,
-      "points": 23,
+      "points": 24,
       "form": [
-        "W",
         "W",
         "D",
         "W",
+        "D",
         "D"
       ]
     },
@@ -307,19 +307,19 @@
       "rank": 16,
       "team": "Факел",
       "slug": "fakel",
-      "played": 16,
+      "played": 17,
       "won": 2,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 10,
-      "goalsFor": 11,
-      "goalsAgainst": 23,
+      "goalsFor": 13,
+      "goalsAgainst": 25,
       "goalDiff": -12,
-      "points": 10,
+      "points": 11,
       "form": [
         "L",
         "L",
-        "L",
         "W",
+        "D",
         "D"
       ]
     }
@@ -11193,11 +11193,84 @@
       "away": "Ростов",
       "homeSlug": "fakel",
       "awaySlug": "rostov",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665068-fakel-rostov-04-12-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665068-fakel-rostov-04-12-2026",
+      "stadium": "Факел",
+      "referee": "Капленков",
+      "events": [
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "4'",
+          "player": "Гиоргобиани",
+          "assist": "Багамаев"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "7'",
+          "player": "Сако"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "25'",
+          "playerIn": "Журавлёв",
+          "playerOut": "Бардачев"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "36'",
+          "player": "Прохин"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "39'",
+          "player": "Олусегун",
+          "assist": "Роналдо"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "46'",
+          "playerIn": "Турищев",
+          "playerOut": "Багамаев"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "46'",
+          "playerIn": "Магомедов",
+          "playerOut": "Гиоргобиани"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "62'",
+          "player": "Олусегун",
+          "assist": null
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "82'",
+          "player": "Нетфуллин",
+          "assist": null
+        }
+      ],
+      "stats": [
+        {
+          "name": "Голы",
+          "home": "2",
+          "away": "2"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-06-Спартак-Динамо М",
@@ -11208,11 +11281,89 @@
       "away": "Динамо М",
       "homeSlug": "spartak",
       "awaySlug": "dinamo-m",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 3,
       "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665066-spartak-dinamo-04-12-2026"
+      "status": "finished",
+      "url": "/football/rpl/552665066-spartak-dinamo-04-12-2026",
+      "stadium": "Лукойл Арена",
+      "referee": "Танашев",
+      "events": [
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "13'",
+          "player": "Фернандес"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "27'",
+          "player": "Жедсон"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
+          "minute": "29'",
+          "player": "Миранчук"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "41'",
+          "playerIn": "Расулов",
+          "playerOut": "Лунев"
+        },
+        {
+          "type": "yellow",
+          "side": "home",
+          "minute": "43'",
+          "player": "Парада"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "51'",
+          "player": "Тюкавин",
+          "assist": "Гладышев"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "61'",
+          "playerIn": "Барко",
+          "playerOut": "Парада"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "67'",
+          "player": "Гладышев",
+          "assist": null
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "69'",
+          "player": "Солари",
+          "assist": "Угальде"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "80'",
+          "player": "Бителло",
+          "assist": "Тюкавин"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Красные карточки",
+          "home": "1",
+          "away": "1"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2026-12-06-Краснодар-Рубин",
@@ -11223,11 +11374,49 @@
       "away": "Рубин",
       "homeSlug": "krasnodar",
       "awaySlug": "rubin",
-      "homeScore": null,
-      "awayScore": null,
-      "live": null,
-      "status": "scheduled",
-      "url": "/football/rpl/552665067-krasnodar-rubin-04-12-2026"
+      "homeScore": 1,
+      "awayScore": 0,
+      "live": "69'",
+      "status": "live",
+      "url": "/football/rpl/552665067-krasnodar-rubin-04-12-2026",
+      "stadium": "Озон Арена (Краснодар)",
+      "referee": "Фролов",
+      "events": [
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "17'",
+          "player": "Черников",
+          "assist": null
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "61'",
+          "playerIn": "Ходжа",
+          "playerOut": "Сааведра"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "71'",
+          "playerIn": "Пальцев",
+          "playerOut": "Воробьёв"
+        }
+      ],
+      "stats": [
+        {
+          "name": "Желтые карточки",
+          "home": "0",
+          "away": "0"
+        },
+        {
+          "name": "Красные карточки",
+          "home": "0",
+          "away": "0"
+        }
+      ],
+      "detailsVersion": 3
     },
     {
       "id": "rpl-2027-02-26-Ахмат-Акрон",
