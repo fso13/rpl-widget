@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-05T22:02:08+03:00",
+  "updatedAt": "2026-12-06T03:53:17+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -10822,6 +10822,8 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665069-akron-orenburg-04-12-2026",
+      "stadium": "Солидарность Арена (Самара-Арена)",
+      "referee": "Чебан",
       "events": [
         {
           "type": "yellow",
@@ -10841,11 +10843,52 @@
           "side": "home",
           "minute": "25'",
           "player": "Беншимол"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "46'",
+          "playerIn": "Ценов",
+          "playerOut": "Лукашов"
+        },
+        {
+          "type": "sub",
+          "side": "home",
+          "minute": "46'",
+          "playerIn": "Болдырев",
+          "playerOut": "Беншимол"
+        },
+        {
+          "type": "goal",
+          "side": "away",
+          "minute": "90'",
+          "player": "Ценов",
+          "assist": "Гузина"
         }
       ],
       "stats": [
         {
+          "name": "Голы",
+          "home": "1",
+          "away": "1"
+        },
+        {
+          "name": "Удары (в створ)",
+          "home": "9 (4)",
+          "away": "9 (4)"
+        },
+        {
+          "name": "Удары по воротам (точность)",
+          "home": "44.4%",
+          "away": "44.4%"
+        },
+        {
           "name": "Угловые",
+          "home": "5",
+          "away": "5"
+        },
+        {
+          "name": "Офсайды",
           "home": "1",
           "away": "1"
         },
@@ -10855,8 +10898,6 @@
           "away": "0"
         }
       ],
-      "stadium": "Солидарность Арена (Самара-Арена)",
-      "referee": "Чебан",
       "detailsVersion": 3
     },
     {
@@ -10873,8 +10914,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665070-rodina-tsska-04-12-2026",
-      "stadium": "Арена Химки",
-      "referee": "Новиков",
       "events": [
         {
           "type": "goal",
@@ -10971,6 +11010,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Арена Химки",
+      "referee": "Новиков",
       "detailsVersion": 3
     },
     {
@@ -10987,8 +11028,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665065-zenit-baltika-04-12-2026",
-      "stadium": "Газпром Арена",
-      "referee": "Прокопов",
       "events": [
         {
           "type": "goal",
@@ -11056,6 +11095,8 @@
           "away": "4"
         }
       ],
+      "stadium": "Газпром Арена",
+      "referee": "Прокопов",
       "detailsVersion": 3
     },
     {
@@ -11072,8 +11113,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665063-akhmat-lokomotiv-04-12-2026",
-      "stadium": "Ахмат-Арена",
-      "referee": "Левников",
       "events": [
         {
           "type": "goal",
@@ -11141,6 +11180,8 @@
           "away": "2"
         }
       ],
+      "stadium": "Ахмат-Арена",
+      "referee": "Левников",
       "detailsVersion": 3
     },
     {
