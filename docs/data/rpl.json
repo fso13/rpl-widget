@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-06T21:12:54+03:00",
+  "updatedAt": "2026-12-06T22:00:36+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -45,6 +45,26 @@
     },
     {
       "rank": 3,
+      "team": "Краснодар",
+      "slug": "krasnodar",
+      "played": 17,
+      "won": 8,
+      "drawn": 7,
+      "lost": 2,
+      "goalsFor": 28,
+      "goalsAgainst": 20,
+      "goalDiff": 8,
+      "points": 31,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "rank": 4,
       "team": "Спартак",
       "slug": "spartak",
       "played": 17,
@@ -61,26 +81,6 @@
         "D",
         "D",
         "L"
-      ]
-    },
-    {
-      "rank": 4,
-      "team": "Краснодар",
-      "slug": "krasnodar",
-      "played": 16,
-      "won": 7,
-      "drawn": 7,
-      "lost": 2,
-      "goalsFor": 27,
-      "goalsAgainst": 20,
-      "goalDiff": 7,
-      "points": 28,
-      "form": [
-        "D",
-        "L",
-        "W",
-        "D",
-        "D"
       ]
     },
     {
@@ -107,20 +107,20 @@
       "rank": 6,
       "team": "Рубин",
       "slug": "rubin",
-      "played": 16,
+      "played": 17,
       "won": 6,
       "drawn": 6,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 20,
-      "goalsAgainst": 19,
-      "goalDiff": 1,
+      "goalsAgainst": 20,
+      "goalDiff": 0,
       "points": 24,
       "form": [
-        "L",
         "W",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
@@ -11198,8 +11198,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665068-fakel-rostov-04-12-2026",
-      "stadium": "Факел",
-      "referee": "Капленков",
       "events": [
         {
           "type": "goal",
@@ -11270,6 +11268,8 @@
           "away": "2"
         }
       ],
+      "stadium": "Факел",
+      "referee": "Капленков",
       "detailsVersion": 3
     },
     {
@@ -11286,8 +11286,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665066-spartak-dinamo-04-12-2026",
-      "stadium": "Лукойл Арена",
-      "referee": "Танашев",
       "events": [
         {
           "type": "yellow",
@@ -11363,6 +11361,8 @@
           "away": "1"
         }
       ],
+      "stadium": "Лукойл Арена",
+      "referee": "Танашев",
       "detailsVersion": 3
     },
     {
@@ -11376,11 +11376,9 @@
       "awaySlug": "rubin",
       "homeScore": 1,
       "awayScore": 0,
-      "live": "69'",
-      "status": "live",
+      "live": null,
+      "status": "finished",
       "url": "/football/rpl/552665067-krasnodar-rubin-04-12-2026",
-      "stadium": "Озон Арена (Краснодар)",
-      "referee": "Фролов",
       "events": [
         {
           "type": "goal",
@@ -11416,6 +11414,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Озон Арена (Краснодар)",
+      "referee": "Фролов",
       "detailsVersion": 3
     },
     {
