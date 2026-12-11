@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-11T07:06:05+03:00",
+  "updatedAt": "2026-12-11T21:24:00+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -185,6 +185,26 @@
     },
     {
       "rank": 10,
+      "team": "Родина",
+      "slug": "rodina",
+      "played": 17,
+      "won": 5,
+      "drawn": 3,
+      "lost": 9,
+      "goalsFor": 24,
+      "goalsAgainst": 34,
+      "goalDiff": -10,
+      "points": 18,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "rank": 11,
       "team": "Локомотив",
       "slug": "lokomotiv",
       "played": 17,
@@ -200,26 +220,6 @@
         "L",
         "W",
         "W",
-        "D"
-      ]
-    },
-    {
-      "rank": 11,
-      "team": "Оренбург",
-      "slug": "orenburg",
-      "played": 17,
-      "won": 3,
-      "drawn": 9,
-      "lost": 5,
-      "goalsFor": 16,
-      "goalsAgainst": 19,
-      "goalDiff": -3,
-      "points": 18,
-      "form": [
-        "D",
-        "L",
-        "L",
-        "L",
         "D"
       ]
     },
@@ -245,22 +245,22 @@
     },
     {
       "rank": 13,
-      "team": "Родина",
-      "slug": "rodina",
+      "team": "Оренбург",
+      "slug": "orenburg",
       "played": 17,
-      "won": 5,
-      "drawn": 3,
-      "lost": 9,
-      "goalsFor": 24,
-      "goalsAgainst": 34,
-      "goalDiff": -10,
+      "won": 3,
+      "drawn": 9,
+      "lost": 5,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
+      "goalDiff": -3,
       "points": 18,
       "form": [
-        "W",
+        "D",
         "L",
         "L",
-        "W",
-        "W"
+        "L",
+        "D"
       ]
     },
     {
