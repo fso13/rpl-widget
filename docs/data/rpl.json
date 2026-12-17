@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-17T20:02:57+03:00",
+  "updatedAt": "2026-12-18T02:20:25+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -8135,8 +8135,6 @@
       "live": null,
       "status": "finished",
       "url": "/football/rpl/552665028-zenit-dinamo-23-10-2026",
-      "stadium": "Газпром Арена",
-      "referee": "Фролов",
       "events": [
         {
           "type": "yellow",
@@ -8198,6 +8196,8 @@
           "away": "0"
         }
       ],
+      "stadium": "Газпром Арена",
+      "referee": "Фролов",
       "detailsVersion": 3
     },
     {
