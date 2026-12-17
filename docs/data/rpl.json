@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updatedAt": "2026-12-17T17:36:16+03:00",
+  "updatedAt": "2026-12-17T20:02:57+03:00",
   "source": "matchtv.ru",
   "standings": [
     {
@@ -8134,52 +8134,61 @@
       "awayScore": 0,
       "live": null,
       "status": "finished",
-      "url": "/football/rpl/552665029-tsska-spartak-23-10-2026",
+      "url": "/football/rpl/552665028-zenit-dinamo-23-10-2026",
+      "stadium": "Газпром Арена",
+      "referee": "Фролов",
       "events": [
         {
-          "type": "goal",
-          "side": "home",
-          "minute": "1'",
-          "player": "Глебов",
-          "assist": null
-        },
-        {
           "type": "yellow",
-          "side": "home",
-          "minute": "18'",
-          "player": "Глебов"
-        },
-        {
-          "type": "goal",
-          "side": "home",
-          "minute": "24'",
-          "player": "Мусаев",
-          "assist": "Круговой"
-        },
-        {
-          "type": "yellow",
-          "side": "home",
-          "minute": "37'",
-          "player": "Лукин"
+          "side": "away",
+          "minute": "43'",
+          "player": "Махамаджонов"
         },
         {
           "type": "yellow",
           "side": "away",
-          "minute": "37'",
-          "player": "Солари"
+          "minute": "51'",
+          "player": "Аларкон"
         },
         {
           "type": "yellow",
-          "side": "home",
+          "side": "away",
+          "minute": "56'",
+          "player": "Алибеков"
+        },
+        {
+          "type": "yellow",
+          "side": "away",
           "minute": "62'",
-          "player": "Жоао"
+          "player": "Зинович"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "63'",
+          "player": "Аугусто",
+          "assist": null
         },
         {
           "type": "sub",
           "side": "away",
           "minute": "64'",
-          "playerIn": "Жедсон",
-          "playerOut": "Бабич"
+          "playerIn": "Лесовой",
+          "playerOut": "Хоссейннейджад"
+        },
+        {
+          "type": "sub",
+          "side": "away",
+          "minute": "64'",
+          "playerIn": "Агаларов",
+          "playerOut": "Вальдемиро"
+        },
+        {
+          "type": "goal",
+          "side": "home",
+          "minute": "77'",
+          "player": "Глушенков",
+          "assist": null
         }
       ],
       "stats": [
@@ -8189,8 +8198,6 @@
           "away": "0"
         }
       ],
-      "stadium": "ВЭБ Арена",
-      "referee": "Левников",
       "detailsVersion": 3
     },
     {
